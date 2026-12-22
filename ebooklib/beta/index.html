@@ -21,7 +21,9 @@
     .brand img{width:38px;height:38px;border-radius:12px;border:1px solid var(--line)}
     button{font:inherit;cursor:pointer}
     button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
-    .lang{border:1px solid var(--line);background:rgba(255,255,255,.07);color:var(--ink);padding:9px 13px;border-radius:99px;min-height:44px}
+    .lang-switcher{display:inline-flex;align-items:center;gap:2px;padding:4px;border:1px solid rgba(255,255,255,.16);border-radius:999px;background:rgba(255,255,255,.07);flex:0 0 auto;}
+    .lang-switcher button{appearance:none;width:auto;min-width:0;margin:0;border:0;background:transparent;color:rgba(247,248,255,.62);font:inherit;font-size:13px;font-weight:700;letter-spacing:.04em;min-height:32px;height:32px;padding:0 10px;border-radius:999px;box-shadow:none;cursor:pointer;transform:none;}
+    .lang-switcher button[aria-pressed="true"]{background:#fff;color:#09111f;}
     main{padding:16px 0 30px}
     .panel{padding:clamp(22px,5vw,44px);border-radius:28px;border:1px solid var(--line);background:linear-gradient(160deg,rgba(255,255,255,.11),rgba(255,255,255,.04));box-shadow:0 24px 80px rgba(0,0,0,.32)}
     .badge{display:inline-flex;align-items:center;gap:9px;color:#d5ffe9;font-size:13px;font-weight:700;letter-spacing:.04em;background:rgba(52,211,153,.12);padding:9px 13px;border:1px solid rgba(52,211,153,.3);border-radius:99px}
@@ -54,7 +56,10 @@
   <div class="page">
     <header>
       <a class="brand" href="../../index.html"><img src="../../eugener68-er-icon.png" alt="" width="38" height="38"><span>EugeneR68 Software LLC</span></a>
-      <button type="button" id="language" class="lang" hidden aria-label="Switch to Russian">Русский</button>
+      <div id="language" class="lang-switcher" role="group" aria-label="Language" hidden>
+        <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-set-lang="ru" aria-pressed="false">RU</button>
+      </div>
     </header>
     <main>
       <section class="panel" aria-labelledby="title">
@@ -90,17 +95,26 @@
       const copy = document.getElementById("copy");
       const status = document.getElementById("status");
       let lang = "en";
-      function setLanguage(next) {
+      function setLanguage(next, persist = false) {
         lang = next;
+        if (persist) { try { localStorage.setItem("er68-lang", lang); } catch (_) {} }
         document.documentElement.lang = lang;
+        document.documentElement.setAttribute("data-lang", lang);
         document.querySelectorAll("[data-en][data-ru]").forEach(element => { element.textContent = element.dataset[lang]; });
-        language.textContent = lang === "en" ? "Русский" : "English";
-        language.setAttribute("aria-label", lang === "en" ? "Switch to Russian" : "Переключить на английский");
+        language.querySelectorAll("[data-set-lang]").forEach(button => button.setAttribute("aria-pressed", String(button.dataset.setLang === lang)));
+        language.setAttribute("aria-label", lang === "en" ? "Language" : "Язык");
         status.textContent = "";
       }
       language.hidden = false;
-      language.addEventListener("click", () => setLanguage(lang === "en" ? "ru" : "en"));
-      if ((navigator.language || "").toLowerCase().startsWith("ru")) setLanguage("ru");
+      language.querySelectorAll("[data-set-lang]").forEach(button => button.addEventListener("click", () => setLanguage(button.dataset.setLang, true)));
+      let preferred = new URLSearchParams(location.search).get("lang");
+      if (preferred !== "en" && preferred !== "ru") {
+        try { preferred = localStorage.getItem("er68-lang"); } catch (_) {}
+      }
+      if (preferred !== "en" && preferred !== "ru") {
+        preferred = (navigator.languages || [navigator.language]).some(code => /^ru(?:-|$)/i.test(code || "")) ? "ru" : "en";
+      }
+      setLanguage(preferred);
       copy.hidden = false;
       copy.addEventListener("click", async () => {
         try {
