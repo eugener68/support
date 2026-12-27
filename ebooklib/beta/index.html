@@ -3,12 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Join the EbookLib public beta on TestFlight for iPhone and iPad.">
+  <meta name="description" content="Join the EbookLib 6.1 beta: EPUB, PDF, FB2, M4B and MP3, with CarPlay support.">
   <meta name="theme-color" content="#0b1020">
   <meta property="og:type" content="website">
   <meta property="og:title" content="EbookLib • Join the public beta">
   <meta property="og:description" content="Read your eBooks and listen to your audiobooks. Try EbookLib on TestFlight.">
   <meta property="og:url" content="https://support.eventhostcompanion.app/ebooklib/beta/">
+  <meta property="og:image" content="https://support.eventhostcompanion.app/ebooklib/assets/carplay-6.1.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
   <title>EbookLib — Public Beta | EugeneR68 Software LLC</title>
   <style>
     :root{color-scheme:dark;--bg:#0b1020;--card:#17203b;--ink:#f7f8ff;--muted:#c1c9df;--line:rgba(255,255,255,.18);--accent:#7dd3fc;--green:#34d399;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
@@ -32,6 +35,9 @@
     .lead{font-size:clamp(18px,4.5vw,22px);line-height:1.42;color:var(--muted);margin:0 0 18px}
     .tags{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 24px}
     .tag{font-size:13px;border:1px solid var(--line);padding:7px 10px;border-radius:99px;background:rgba(255,255,255,.05)}
+    .hero-art{margin:22px 0 0;overflow:hidden;border-radius:18px;border:1px solid var(--line);background:#06111b}
+    .hero-art img{display:block;width:100%;height:auto}
+    .hero-art figcaption{padding:12px 14px;font-size:13px;color:var(--muted);line-height:1.45}
     .browser-help{color:var(--ink);background:rgba(125,211,252,.10);border:1px solid rgba(125,211,252,.38);border-radius:18px;padding:16px;margin:0 0 16px}
     .browser-help strong{display:block;font-size:17px;margin-bottom:7px}
     .browser-help p{color:var(--muted);line-height:1.48;margin:0}
@@ -63,16 +69,20 @@
     </header>
     <main>
       <section class="panel" aria-labelledby="title">
-        <div class="badge"><span class="dot" aria-hidden="true"></span><span data-en="PUBLIC BETA" data-ru="ОТКРЫТАЯ БЕТА">PUBLIC BETA</span></div>
+        <div class="badge"><span class="dot" aria-hidden="true"></span><span data-en="VERSION 6.1 · BETA" data-ru="ВЕРСИЯ 6.1 · БЕТА">VERSION 6.1 · BETA</span></div>
         <h1 id="title">EbookLib</h1>
-        <p class="lead" data-en="Your eBooks and audiobooks, together. Help shape the next release." data-ru="Электронные и аудиокниги в одном приложении. Помогите нам сделать следующую версию лучше.">Your eBooks and audiobooks, together. Help shape the next release.</p>
-        <div class="tags" aria-label="Supported formats"><span class="tag">EPUB</span><span class="tag">PDF</span><span class="tag">FB2</span><span class="tag">M4B</span></div>
+        <p class="lead" data-en="Your personal library, reader and audiobook player. Discover EbookLib 6.1 with full CarPlay integration." data-ru="Ваша личная библиотека, читалка и плеер аудиокниг. Знакомьтесь с EbookLib 6.1 и полноценной интеграцией с CarPlay.">Your personal library, reader and audiobook player. Discover EbookLib 6.1 with full CarPlay integration.</p>
+        <div class="tags" aria-label="Supported formats"><span class="tag">EPUB</span><span class="tag">PDF</span><span class="tag">FB2</span><span class="tag">M4B</span><span class="tag">MP3</span><span class="tag">CarPlay</span></div>
         <aside id="in-app-help" class="browser-help" hidden>
           <strong data-en="Opening from Instagram or Facebook?" data-ru="Открыли страницу из Instagram или Facebook?">Opening from Instagram or Facebook?</strong>
           <p><span data-en="To avoid installation errors, tap the" data-ru="Чтобы избежать ошибки установки, нажмите">To avoid installation errors, tap the</span> <b>⋯</b> <span data-en="menu and choose" data-ru="и выберите">menu and choose</span> <b data-en="Open in external browser" data-ru="Open in external browser (Открыть во внешнем браузере)">Open in external browser</b><span data-en=". Then tap Join TestFlight below." data-ru=". Затем нажмите кнопку Join TestFlight.">. Then tap Join TestFlight below.</span></p>
         </aside>
         <a class="cta" id="join" href="https://testflight.apple.com/join/Jhr4597g"><span data-en="Join TestFlight" data-ru="Присоединиться в TestFlight">Join TestFlight</span> <span aria-hidden="true">↗</span></a>
         <p class="compat" data-en="Free public beta for compatible iPhone and iPad devices. Apple TestFlight is required; eligibility is shown on the invitation page." data-ru="Бесплатная открытая бета для совместимых iPhone и iPad. Необходимо приложение Apple TestFlight; требования указаны на странице приглашения.">Free public beta for compatible iPhone and iPad devices. Apple TestFlight is required; eligibility is shown on the invitation page.</p>
+        <figure class="hero-art">
+          <img src="../assets/carplay-6.1.jpg" alt="Illustration of the EbookLib audiobook library and CarPlay player" data-alt-en="Illustration of the EbookLib audiobook library and CarPlay player" data-alt-ru="Иллюстрация библиотеки аудиокниг EbookLib и плеера CarPlay" width="1600" height="900">
+          <figcaption data-en="Full CarPlay integration, background playback and offline listening. Import individual books and entire audiobook collections." data-ru="Полноценная интеграция с CarPlay, фоновое воспроизведение и прослушивание без интернета. Импорт отдельных книг и целых коллекций аудиокниг.">Full CarPlay integration, background playback and offline listening. Import individual books and entire audiobook collections.</figcaption>
+        </figure>
         <details id="trouble">
           <summary data-en="Having trouble opening TestFlight?" data-ru="Не получается открыть TestFlight?">Having trouble opening TestFlight?</summary>
           <ol>
@@ -84,7 +94,7 @@
         </details>
       </section>
     </main>
-    <footer><a href="../../marketing.html" data-en="About EbookLib" data-ru="О приложении EbookLib">About EbookLib</a><a href="../../feedback-form.html" data-en="Contact support" data-ru="Связаться с поддержкой">Contact support</a></footer>
+    <footer><a href="../../marketing.html?lang=en" data-lang-link="../../marketing.html" data-en="About EbookLib" data-ru="О приложении EbookLib">About EbookLib</a><a href="../../feedback-form.html?lang=en" data-lang-link="../../feedback-form.html" data-en="Contact support" data-ru="Связаться с поддержкой">Contact support</a></footer>
   </div>
   <script>
     (() => {
@@ -97,10 +107,15 @@
       let lang = "en";
       function setLanguage(next, persist = false) {
         lang = next;
-        if (persist) { try { localStorage.setItem("er68-lang", lang); } catch (_) {} }
+        if (persist) {
+          try { localStorage.setItem("er68-lang", lang); } catch (_) {}
+          try { const url = new URL(location.href); url.searchParams.set("lang", lang); history.replaceState(null, "", url.href); } catch (_) {}
+        }
         document.documentElement.lang = lang;
         document.documentElement.setAttribute("data-lang", lang);
         document.querySelectorAll("[data-en][data-ru]").forEach(element => { element.textContent = element.dataset[lang]; });
+        document.querySelectorAll("[data-alt-en][data-alt-ru]").forEach(element => { element.alt = element.getAttribute("data-alt-" + lang); });
+        document.querySelectorAll("[data-lang-link]").forEach(link => { const url = new URL(link.dataset.langLink, location.href); url.searchParams.set("lang", lang); link.href = url.href; });
         language.querySelectorAll("[data-set-lang]").forEach(button => button.setAttribute("aria-pressed", String(button.dataset.setLang === lang)));
         language.setAttribute("aria-label", lang === "en" ? "Language" : "Язык");
         status.textContent = "";

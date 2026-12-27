@@ -69,31 +69,36 @@
       "trivia.noticeTitle": "Simple, fun interface",
       "trivia.noticeBody": "Minimalist design, zero distractions — just questions, answers, explanations, scores, and bragging rights.",
 
-      "ebook.title": "EbookLib — OPDS Catalog Browser, Library and Reader",
-      "ebook.description": "Browse OPDS catalogs, download books, and read EPUB or PDF files across Apple devices.",
-      "ebook.heroEyebrow": "OPDS catalog browser • Library • Reader",
-      "ebook.heroTitle2": "Your eBook catalogs, library, and reader in one place.",
-      "ebook.heroLead": "Browse OPDS catalogs, download books, organize your library, and read EPUB or PDF files across your Apple devices.",
-      "ebook.screenTitle": "Find. Download. Read.",
-      "ebook.screenBody": "A modern library workflow for people who use OPDS catalogs and want their books under one roof.",
-      "ebook.screenFeatureTitle": "iCloud sync",
-      "ebook.screenFeatureBody": "Your catalog list and downloaded books stay available across iPhone and iPad.",
-      "ebook.sectionTitle": "Key features",
-      "ebook.sectionLead": "Designed for readers who want control over catalogs, downloads, formats, and reading progress.",
-      "ebook.f1Title": "OPDS catalog management",
-      "ebook.f1Body": "Add, edit, delete, browse, and search OPDS catalogs from your own list or a preset web list.",
-      "ebook.f2Title": "Library tab",
-      "ebook.f2Body": "View, search, sort, and organize downloaded books in one clean place.",
-      "ebook.f3Title": "Built-in reading",
-      "ebook.f3Body": "Open EPUB and PDF books in the application reader, or choose Apple Books for EPUB files.",
-      "ebook.f4Title": "Reading progress",
-      "ebook.f4Body": "Reopen a book from where you stopped and manage your active reading list.",
-      "ebook.f5Title": "Format flexibility",
-      "ebook.f5Body": "Download EPUB, PDF, and FB2 files. FB2 can be opened in the reader app of your choice.",
-      "ebook.f6Title": "iCloud integration",
-      "ebook.f6Body": "Keep your catalog list and downloaded books synchronized across iPhone and iPad.",
-      "ebook.noticeTitle": "Everything for catalog-based reading",
-      "ebook.noticeBody": "No need to jump between apps just to discover, download, organize, and read. EbookLib brings the full flow together.",
+      "ebook.title": "EbookLib — Personal Library, eBook Reader & Audiobook Player",
+      "ebook.description": "EbookLib 6.1 brings EPUB, PDF, FB2, M4B and MP3 books together, with iCloud sync and CarPlay.",
+      "ebook.heroEyebrow": "Version 6.1 • TestFlight beta",
+      "ebook.heroTitle2": "Your library. Read and listen anywhere.",
+      "ebook.heroLead": "Discover books in OPDS catalogs and web stores, organize your own library, read eBooks and listen to audiobooks on iPhone, iPad and with CarPlay.",
+      "ebook.betaButton": "Join the 6.1 beta",
+      "ebook.storeButton": "Current App Store release",
+      "ebook.betaNote": "The 6.1 features shown here are in beta. The App Store link opens the current production version.",
+      "ebook.artAlt": "Illustration of the EbookLib audiobook library on iPhone and its CarPlay player",
+      "ebook.artCaption": "EbookLib 6.1 • Your audiobook library on the road (illustration)",
+      "ebook.sectionTitle": "One library. More ways to enjoy books.",
+      "ebook.sectionLead": "From finding a new read to continuing the same audiobook in the car, keep your own collection under one roof.",
+      "ebook.f1Title": "Full CarPlay integration",
+      "ebook.f1Body": "Browse audiobooks, resume playback, navigate chapters and use car controls. Navigation prompts pause the book and playback resumes afterward.",
+      "ebook.f2Title": "M4B and MP3 audiobooks",
+      "ebook.f2Body": "Dedicated audiobook library and player, chapter navigation, background playback, a persistent mini-player, covers and metadata editing.",
+      "ebook.f3Title": "Built-in eBook reader",
+      "ebook.f3Body": "Read EPUB, PDF and FB2 in the app. Use tables of contents, bookmarks, reading progress and customizable reading settings.",
+      "ebook.f4Title": "Import books and collections",
+      "ebook.f4Body": "Import individual eBooks, audiobook files, MP3 book folders or entire folder collections into your selected library folders.",
+      "ebook.f5Title": "Discover and organize",
+      "ebook.f5Body": "Browse and search saved OPDS catalogs and web stores, download books, and search or sort your eBook and audiobook libraries.",
+      "ebook.f6Title": "iCloud synchronization",
+      "ebook.f6Body": "Sync catalogs, reading and listening positions across iPhone and iPad when using the same iCloud library folders.",
+      "ebook.f7Title": "Offline listening and reading",
+      "ebook.f7Body": "Keep downloaded books available offline. Offload local iCloud copies to save space, retain library metadata and download when needed.",
+      "ebook.f8Title": "Your own collection",
+      "ebook.f8Body": "Separate eBook and audiobook library folders. Organize by author, series and recent activity, and keep track of what you are reading or listening to.",
+      "ebook.noticeTitle": "A complete app for book enthusiasts",
+      "ebook.noticeBody": "EbookLib brings discovery, organization, reading and listening together. Your books, your library, your way.",
 
       "playlist.title": "Playlist Builder — Build playlists from your favorite artists",
       "playlist.description": "Build Music app playlists from library artists or a manual list, with language filters and iCloud sync.",
@@ -278,31 +283,36 @@
       "trivia.noticeTitle": "Простой и весёлый интерфейс",
       "trivia.noticeBody": "Минимум отвлечений — только вопросы, ответы, пояснения, очки и повод похвастаться.",
 
-      "ebook.title": "EbookLib — браузер OPDS-каталогов, библиотека и читалка",
-      "ebook.description": "Просматривайте OPDS-каталоги, скачивайте книги и читайте EPUB или PDF на устройствах Apple.",
-      "ebook.heroEyebrow": "Браузер OPDS-каталогов • Библиотека • Читалка",
-      "ebook.heroTitle2": "Каталоги, библиотека и читалка — в одном месте.",
-      "ebook.heroLead": "Просматривайте OPDS-каталоги, скачивайте книги, организуйте библиотеку и читайте EPUB или PDF на устройствах Apple.",
-      "ebook.screenTitle": "Найти. Скачать. Читать.",
-      "ebook.screenBody": "Современный сценарий для тех, кто пользуется OPDS-каталогами и хочет держать книги в одном месте.",
-      "ebook.screenFeatureTitle": "Синхронизация через iCloud",
-      "ebook.screenFeatureBody": "Список каталогов и скачанные книги доступны на iPhone и iPad.",
-      "ebook.sectionTitle": "Главные возможности",
-      "ebook.sectionLead": "Для читателей, которым важен контроль над каталогами, загрузками, форматами и прогрессом чтения.",
-      "ebook.f1Title": "Управление OPDS-каталогами",
-      "ebook.f1Body": "Добавляйте, редактируйте, удаляйте, просматривайте и ищите OPDS-каталоги — свои или из готового списка.",
-      "ebook.f2Title": "Вкладка «Библиотека»",
-      "ebook.f2Body": "Просматривайте, ищите, сортируйте и организуйте скачанные книги в одном месте.",
-      "ebook.f3Title": "Встроенное чтение",
-      "ebook.f3Body": "Открывайте EPUB и PDF в приложении или выбирайте Apple Books для EPUB.",
-      "ebook.f4Title": "Прогресс чтения",
-      "ebook.f4Body": "Продолжайте с того места, где остановились, и управляйте списком активного чтения.",
-      "ebook.f5Title": "Гибкость форматов",
-      "ebook.f5Body": "Скачивайте EPUB, PDF и FB2. FB2 можно открыть в выбранной читалке.",
-      "ebook.f6Title": "Интеграция с iCloud",
-      "ebook.f6Body": "Список каталогов и скачанные книги синхронизируются между iPhone и iPad.",
-      "ebook.noticeTitle": "Всё для чтения из каталогов",
-      "ebook.noticeBody": "Не нужно прыгать между приложениями, чтобы найти, скачать, упорядочить и прочитать. EbookLib собирает весь процесс вместе.",
+      "ebook.title": "EbookLib — личная библиотека, читалка и плеер аудиокниг",
+      "ebook.description": "EbookLib 6.1 объединяет книги EPUB, PDF, FB2, M4B и MP3 с синхронизацией через iCloud и поддержкой CarPlay.",
+      "ebook.heroEyebrow": "Версия 6.1 • Бета в TestFlight",
+      "ebook.heroTitle2": "Ваша библиотека. Читайте и слушайте где угодно.",
+      "ebook.heroLead": "Находите книги в OPDS-каталогах и интернет-магазинах, организуйте личную библиотеку, читайте и слушайте аудиокниги на iPhone, iPad и в автомобиле через CarPlay.",
+      "ebook.betaButton": "Присоединиться к бете 6.1",
+      "ebook.storeButton": "Текущая версия в App Store",
+      "ebook.betaNote": "Возможности версии 6.1 пока доступны в бете. Ссылка App Store ведёт на текущую общедоступную версию.",
+      "ebook.artAlt": "Иллюстрация библиотеки аудиокниг EbookLib на iPhone и плеера CarPlay",
+      "ebook.artCaption": "EbookLib 6.1 • Ваша библиотека аудиокниг в дороге (иллюстрация)",
+      "ebook.sectionTitle": "Одна библиотека. Больше способов наслаждаться книгами.",
+      "ebook.sectionLead": "От поиска новой книги до продолжения прослушивания в автомобиле — вся ваша коллекция в одном приложении.",
+      "ebook.f1Title": "Полноценная интеграция с CarPlay",
+      "ebook.f1Body": "Просматривайте аудиокниги, продолжайте прослушивание, переходите между главами и управляйте воспроизведением с экрана автомобиля. Книга приостанавливается на время подсказок навигатора и продолжает звучать после них.",
+      "ebook.f2Title": "Аудиокниги M4B и MP3",
+      "ebook.f2Body": "Отдельная библиотека и плеер аудиокниг, переходы по главам, фоновое воспроизведение, мини-плеер, обложки и редактор метаданных.",
+      "ebook.f3Title": "Встроенная читалка",
+      "ebook.f3Body": "Читайте EPUB, PDF и FB2 в приложении. Пользуйтесь оглавлением, закладками, сохранением прогресса и настройками чтения.",
+      "ebook.f4Title": "Импорт книг и коллекций",
+      "ebook.f4Body": "Импортируйте отдельные электронные книги, аудиофайлы, папки с MP3-книгами и целые коллекции в выбранные папки библиотеки.",
+      "ebook.f5Title": "Поиск и организация",
+      "ebook.f5Body": "Просматривайте и ищите книги в сохранённых OPDS-каталогах и интернет-магазинах, скачивайте книги, ищите и сортируйте их в обеих библиотеках.",
+      "ebook.f6Title": "Синхронизация через iCloud",
+      "ebook.f6Body": "Синхронизируйте каталоги, позиции чтения и прослушивания между iPhone и iPad при использовании общих папок iCloud.",
+      "ebook.f7Title": "Чтение и прослушивание без интернета",
+      "ebook.f7Body": "Скачанные книги доступны офлайн. Выгружайте локальные копии из iCloud для экономии места, сохраняя метаданные, и загружайте их при необходимости.",
+      "ebook.f8Title": "Ваша собственная коллекция",
+      "ebook.f8Body": "Раздельные папки электронных и аудиокниг. Организуйте книги по авторам, сериям и недавней активности, отслеживайте, что читаете и слушаете.",
+      "ebook.noticeTitle": "Полноценное приложение для любителей книг",
+      "ebook.noticeBody": "EbookLib объединяет поиск, организацию, чтение и прослушивание. Ваши книги, ваша библиотека, ваши правила.",
 
       "playlist.title": "Playlist Builder — создавайте плейлисты из любимых исполнителей",
       "playlist.description": "Создавайте плейлисты в приложении «Музыка» из исполнителей библиотеки или ручного списка, с фильтрами по языку и синхронизацией через iCloud.",
@@ -495,6 +505,12 @@
       btn.setAttribute("aria-pressed", btn.getAttribute("data-set-lang") === lang ? "true" : "false");
     });
 
+    document.querySelectorAll("[data-i18n-lang-link]").forEach(function (link) {
+      var url = new URL(link.getAttribute("data-i18n-lang-link"), window.location.href);
+      url.searchParams.set("lang", lang);
+      link.href = url.href;
+    });
+
     var switcher = document.querySelector(".lang-switcher");
     if (switcher) switcher.setAttribute("aria-label", t(lang, "nav.lang"));
   }
@@ -503,6 +519,13 @@
     try {
       localStorage.setItem(STORAGE_KEY, lang);
     } catch (e) {}
+    if (document.documentElement.hasAttribute("data-share-language")) {
+      try {
+        var url = new URL(window.location.href);
+        url.searchParams.set("lang", lang);
+        history.replaceState(null, "", url.href);
+      } catch (e) {}
+    }
     apply(lang);
   }
 
