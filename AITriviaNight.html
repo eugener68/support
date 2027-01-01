@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title data-i18n="trivia.title">AI Trivia Night — AI Trivia That Gets You Thinking</title>
   <meta name="description" content="AI-powered trivia for solo players, families, friends, and party hosts." data-i18n-content="trivia.description" />
-  <script src="i18n.js" defer></script>
+  <script src="i18n.js?v=20270101" defer></script>
   <style>
 :root {
   --bg: #0b1020;
@@ -307,6 +307,26 @@ footer a { color: var(--muted); }
   .site-logo-showcase { width: min(280px, 86vw); }
 }
 
+
+/* AI Trivia Night campaign art */
+.trivia-art { margin: 0; padding: 0; overflow: hidden; transform: none; }
+.trivia-art img, .tv-art img { display: block; width: 100%; height: auto; }
+.trivia-art figcaption { padding: 22px 26px; }
+.trivia-art figcaption h2 { font-size: clamp(24px, 3vw, 34px); margin: 0 0 8px; }
+.trivia-art figcaption p { margin: 0; }
+.tv-section { padding: 24px 0 42px; }
+.tv-panel { display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; overflow: hidden; background: linear-gradient(125deg, rgba(135,53,125,.24), rgba(255,177,68,.07)); }
+.tv-art { margin: 0; }
+.tv-art img { aspect-ratio: 16 / 9; object-fit: cover; }
+.tv-copy { padding: clamp(24px, 3.2vw, 42px); }
+.tv-copy h2 { font-size: clamp(28px, 3.4vw, 44px); margin-top: 14px; }
+.tv-copy .eyebrow { color: #ffdc9a; border-color: rgba(255,194,107,.34); }
+.tv-copy ul { padding-left: 22px; color: var(--muted); line-height: 1.6; }
+.tv-copy li { margin: 8px 0; }
+.tv-copy .fineprint { margin-bottom: 0; }
+@media (max-width: 900px) { .tv-panel { grid-template-columns: 1fr; } .tv-section { padding-top: 12px; } }
+@media (max-width: 520px) { header { flex-wrap: wrap; gap: 12px; } .trivia-art figcaption { padding: 20px; } }
+
 </style>
   
 </head>
@@ -338,14 +358,31 @@ footer a { color: var(--muted); }
       <a class="button secondary" href="feedback-form.html" data-i18n="common.contactSupport">Contact support</a>
     </div>
   </div>
-  <aside class="preview-card">
-    <div class="phone"><div class="screen">
-      <div class="screen-title"><span data-i18n="common.triviaName">AI Trivia Night</span><span data-i18n="trivia.screenMeta">Fresh every game</span></div>
+  <figure class="preview-card trivia-art">
+    <img src="trivia-night-mobile.webp" width="1440" height="960" alt="Friends sharing a trivia game on an iPad" data-i18n-alt="trivia.heroArtAlt" fetchpriority="high">
+    <figcaption>
       <h2 data-i18n="trivia.screenTitle">No recycled trivia.</h2>
       <p data-i18n="trivia.screenBody">Choose your topic, tune the difficulty, set the age group, and let AI build questions tailored to your audience.</p>
-      <div class="feature"><strong data-i18n="trivia.screenFeatureTitle">Team or Solo</strong><span data-i18n="trivia.screenFeatureBody">Host the room or challenge yourself.</span></div>
-    </div></div>
-  </aside>
+    </figcaption>
+  </figure>
+</section>
+<section class="tv-section" id="apple-tv">
+  <div class="glass tv-panel">
+    <figure class="tv-art">
+      <img src="trivia-night-apple-tv.webp" width="1440" height="810" alt="Friends playing a trivia game on the living-room television" data-i18n-alt="trivia.tvArtAlt" loading="lazy">
+    </figure>
+    <div class="tv-copy">
+      <div class="eyebrow" data-i18n="trivia.tvBadge">Apple TV • Coming soon</div>
+      <h2 data-i18n="trivia.tvTitle">Bring quiz night to the big screen.</h2>
+      <p data-i18n="trivia.tvBody">Version 4.0 brings AI Trivia Night to Apple TV. Gather friends in the living room, choose your quiz, and run the whole team game with the TV remote.</p>
+      <ul>
+        <li data-i18n="trivia.tvFeature1">2–4 teams and a live scoreboard</li>
+        <li data-i18n="trivia.tvFeature2">AI-generated questions, timed rounds and answer explanations</li>
+        <li data-i18n="trivia.tvFeature3">English, Russian or bilingual quizzes</li>
+      </ul>
+      <p class="fineprint" data-i18n="trivia.tvNote">Apple TV availability is pending App Store approval.</p>
+    </div>
+  </div>
 </section>
 <section>
   <div class="section-head">
