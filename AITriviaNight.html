@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title data-i18n="trivia.title">AI Trivia Night — AI Trivia That Gets You Thinking</title>
   <meta name="description" content="AI-powered trivia for solo players, families, friends, and party hosts." data-i18n-content="trivia.description" />
-  <script src="i18n.js?v=20270101" defer></script>
+  <script src="i18n.js?v=20270101b" defer></script>
   <style>
 :root {
   --bg: #0b1020;
@@ -327,6 +327,14 @@ footer a { color: var(--muted); }
 @media (max-width: 900px) { .tv-panel { grid-template-columns: 1fr; } .tv-section { padding-top: 12px; } }
 @media (max-width: 520px) { header { flex-wrap: wrap; gap: 12px; } .trivia-art figcaption { padding: 20px; } }
 
+
+.beta-join { display: grid; grid-template-columns: 132px minmax(0, 1fr); gap: 18px; align-items: center; padding: 16px; margin-top: 24px; border: 1px solid rgba(255,194,107,.30); border-radius: 22px; background: rgba(0,0,0,.15); }
+.beta-qr { display: block; border-radius: 10px; overflow: hidden; background: #fff; }
+.beta-qr img { width: 100%; height: auto; display: block; }
+.beta-join h3 { font-size: 20px; margin: 0 0 6px; }
+.beta-join p { margin: 0 0 12px; font-size: 14px; }
+.beta-join .button { min-height: 42px; font-size: 14px; padding: 0 16px; }
+@media (max-width: 520px) { .beta-join { grid-template-columns: 1fr; } .beta-qr { width: 144px; } }
 </style>
   
 </head>
@@ -381,6 +389,14 @@ footer a { color: var(--muted); }
         <li data-i18n="trivia.tvFeature3">English, Russian or bilingual quizzes</li>
       </ul>
       <p class="fineprint" data-i18n="trivia.tvNote">Apple TV availability is pending App Store approval.</p>
+      <div class="beta-join">
+        <a class="beta-qr" href="https://testflight.apple.com/join/Z51mYnzP" aria-label="Scan to join AI Trivia Night beta in TestFlight" data-i18n-aria-label="trivia.betaQRAlt"><img src="trivia-night-testflight.png" width="444" height="444" alt="Scan to join AI Trivia Night beta in TestFlight" data-i18n-alt="trivia.betaQRAlt" loading="lazy"></a>
+        <div>
+          <h3 data-i18n="trivia.betaTitle">Try the beta</h3>
+          <p data-i18n="trivia.betaInstructions">Scan on your iPhone or iPad and accept the invitation in TestFlight. Open TestFlight on Apple TV using the same Apple Account; the TV build appears when available to your tester group.</p>
+          <a class="button primary" href="https://testflight.apple.com/join/Z51mYnzP" data-i18n="trivia.betaButton">Join on TestFlight</a>
+        </div>
+      </div>
     </div>
   </div>
 </section>
