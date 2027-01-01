@@ -307,6 +307,9 @@ footer a { color: var(--muted); }
   .site-logo-showcase { width: min(280px, 86vw); }
 }
 
+/* Privacy page localized text; the shared language switcher sets html.lang. */
+html[lang="ru"] .privacy-en, html:not([lang="ru"]) .privacy-ru { display: none; }
+.content-box > div[lang] > h2:not(:first-child) { margin-top: 34px; font-size: clamp(27px, 4vw, 38px); }
 </style>
   
 </head>
@@ -331,15 +334,56 @@ footer a { color: var(--muted); }
   <div>
     <div class="eyebrow"><span class="pulse"></span> <span data-i18n="privacy.heroEyebrow">Privacy Policy</span></div>
     <h1><span class="gradient" data-i18n="privacy.heroTitle">Privacy matters.</span><br><span data-i18n="privacy.heroTitle2">Simple, clear, and respectful.</span></h1>
-    <p class="lead" data-i18n="privacy.heroLead">Last updated: July 26, 2025</p>
+    <p class="lead privacy-en" lang="en">Last updated: December 31, 2026</p>
+    <p class="lead privacy-ru" lang="ru">Последнее обновление: 31 декабря 2026 г.</p>
   </div>
 </section>
 <section>
   <div class="content-box">
-    <h2 data-i18n="privacy.boxTitle">Privacy Policy</h2>
-    <p data-i18n="privacy.p1">This app does not collect, store, or share any personal information.</p>
-    <p data-i18n="privacy.p2">We do not use third-party analytics, advertising, or tracking tools.</p>
-    <p data-i18n-html="privacy.p3">If you have any questions, please <a class="app-link" href="feedback-form.html">contact us</a>.</p>
+    <div class="privacy-en" lang="en">
+    <h2>Privacy Policy</h2>
+    <p>EugeneR68 Software LLC respects your privacy. This policy describes how information is handled in our apps and on our support website.</p>
+    <h2>AI Trivia Night</h2>
+    <p>AI Trivia Night does not require a separate developer account. When you request an AI-generated quiz, the app sends selected parameters, such as category, difficulty, tone, question format, language, and a randomly generated session identifier, to our online service. On platforms that offer custom quiz topics or instructions, information you enter in those fields may also be sent. Please do not include personal or sensitive information in quiz prompts.</p>
+    <p>Our backend uses these details to generate questions, separate game sessions, and operate the service. Quiz generation uses third-party AI services, including Google Gemini, OpenAI, or Anthropic Claude, depending on the selected or configured provider and availability. The service may keep quiz-related information and technical logs, including IP addresses, request timestamps, and error information, for operation and troubleshooting.</p>
+    <p>The Apple TV version processes team names and scores on the device; they are not sent to the quiz generation service. Language and game preferences are stored locally. The built-in practice round can be played offline without contacting the quiz generation service. The Apple TV version does not include third-party advertising, analytics, or tracking SDKs and does not use information for targeted advertising.</p>
+    <p>The iPhone and iPad version uses Google Firebase Crashlytics to collect crash reports and associated technical diagnostic information to help identify and resolve errors. Features and integrations may vary by platform.</p>
+    <h2>Purchases and subscriptions</h2>
+    <p>Purchases and subscriptions on Apple devices are handled by Apple through StoreKit. The app uses purchase and entitlement information to determine whether premium features are available and to restore eligible purchases. Where a different app store handles a purchase, its own privacy and payment policies apply. We do not receive your payment card details.</p>
+    <h2>EbookLib</h2>
+    <p>EbookLib lets you import and organize eBooks and audiobooks, read and listen on your devices, and use local storage or iCloud. Library information, catalogs, bookmarks, and reading or listening progress may be stored and synchronized through your Apple account when iCloud sync is enabled. If you connect to an OPDS catalog or web store, your requests and any information you provide to that service are subject to the provider's own privacy policy.</p>
+    <h2>Playlist Builder</h2>
+    <p>Playlist Builder uses Apple Music access with your authorization to browse your music library, search the music catalog, and create playlists. Artist selections, language tags, drafts, and preferences may be stored on your device or synchronized through iCloud. Apple Music and iCloud are operated by Apple under its own privacy policy. You can manage app permissions and iCloud settings on your device.</p>
+    <h2>Website and support</h2>
+    <p>If you contact us through our support form, we receive the name, email address, message, and any other information you choose to provide. We use this information to respond to your request. The support form uses Formspree and Google reCAPTCHA for submission and abuse prevention.</p>
+    <p>Our website may store your language preference locally in your browser. Hosting and other services may process routine connection or security information.</p>
+    <h2>Data retention, your choices, and contact</h2>
+    <p>Information processed for our services, support, and troubleshooting may be retained for the purposes described above and to comply with applicable legal requirements. You can manage locally stored information, Apple account permissions, and available sync settings on your devices. Third-party services are subject to their own privacy policies.</p>
+    <p>We do not sell personal information. If you have questions about this policy or wish to request access to or deletion of information where applicable, please contact EugeneR68 Software LLC through our support form.</p>
+    <p><a class="app-link" href="feedback-form.html?lang=en" data-i18n-lang-link="feedback-form.html">Contact support</a></p>
+  </div>
+    <div class="privacy-ru" lang="ru">
+    <h2>Политика конфиденциальности</h2>
+    <p>Компания EugeneR68 Software LLC уважает вашу конфиденциальность. Настоящая политика описывает порядок обработки информации в наших приложениях и на сайте поддержки.</p>
+    <h2>AI Trivia Night</h2>
+    <p>AI Trivia Night не требует создания отдельной учётной записи у разработчика. При создании викторины приложение отправляет нашему онлайн-сервису выбранные параметры: тему, сложность, стиль, формат вопросов, язык и случайно сгенерированный идентификатор сеанса. На платформах, где можно указать свою тему или инструкции, введённая в этих полях информация также может передаваться. Пожалуйста, не указывайте персональные или конфиденциальные данные в запросах для викторин.</p>
+    <p>Наш сервер использует эти сведения для генерации вопросов, разграничения игровых сеансов и обеспечения работы сервиса. Для создания викторин используются сторонние сервисы искусственного интеллекта, включая Google Gemini, OpenAI или Anthropic Claude, в зависимости от выбранного или настроенного поставщика и его доступности. Для работы сервиса и устранения неполадок могут храниться данные, связанные с викторинами, и технические журналы, включая IP-адреса, время запросов и сведения об ошибках.</p>
+    <p>В версии для Apple TV названия команд и баллы обрабатываются на устройстве и не передаются сервису генерации викторин. Язык и игровые настройки хранятся локально. Встроенный пробный раунд доступен офлайн, без подключения к сервису генерации викторин. Версия для Apple TV не использует сторонние рекламные, аналитические или отслеживающие SDK, а также не использует информацию для персонализированной рекламы.</p>
+    <p>Версия для iPhone и iPad использует Google Firebase Crashlytics для сбора отчётов о сбоях и связанных технических диагностических данных, необходимых для выявления и устранения ошибок. Функциональность и интеграции могут различаться в зависимости от платформы.</p>
+    <h2>Покупки и подписки</h2>
+    <p>Покупки и подписки на устройствах Apple обрабатываются компанией Apple через StoreKit. Приложение использует информацию о покупках и приобретённом доступе для определения доступности премиум-функций и восстановления соответствующих покупок. Если покупку обрабатывает другой магазин приложений, действуют его собственные правила конфиденциальности и оплаты. Мы не получаем данные ваших банковских карт.</p>
+    <h2>EbookLib</h2>
+    <p>EbookLib позволяет импортировать и организовывать электронные книги и аудиокниги, читать и слушать их на ваших устройствах, а также использовать локальное хранилище или iCloud. Информация о библиотеке, каталогах, закладках и прогрессе чтения или прослушивания может храниться и синхронизироваться через вашу учётную запись Apple при включённой синхронизации iCloud. Если вы подключаетесь к каталогу OPDS или интернет-магазину, ваши запросы и сведения, которые вы предоставляете этому сервису, обрабатываются в соответствии с его политикой конфиденциальности.</p>
+    <h2>Playlist Builder</h2>
+    <p>Playlist Builder с вашего разрешения использует доступ к Apple Music для просмотра музыкальной библиотеки, поиска в музыкальном каталоге и создания плейлистов. Выбранные исполнители, языковые метки, черновики и настройки могут храниться на устройстве или синхронизироваться через iCloud. Сервисы Apple Music и iCloud предоставляются компанией Apple в соответствии с её политикой конфиденциальности. Управлять разрешениями приложений и настройками iCloud можно на вашем устройстве.</p>
+    <h2>Сайт и служба поддержки</h2>
+    <p>Если вы обращаетесь к нам через форму поддержки, мы получаем ваше имя, адрес электронной почты, сообщение и другие сведения, которые вы решите предоставить. Мы используем их для ответа на обращение. Для передачи сообщений и защиты от злоупотреблений форма поддержки использует Formspree и Google reCAPTCHA.</p>
+    <p>Наш сайт может сохранять выбранный вами язык локально в браузере. Хостинг и другие сервисы могут обрабатывать стандартную техническую информацию, связанную с подключением и безопасностью.</p>
+    <h2>Хранение данных, ваши права и контакты</h2>
+    <p>Информация, обрабатываемая для работы наших сервисов, поддержки и устранения неполадок, может храниться для указанных выше целей и выполнения применимых правовых требований. Управлять локальными данными, разрешениями приложений и доступными настройками синхронизации можно на своих устройствах. Для сторонних сервисов действуют их собственные политики конфиденциальности.</p>
+    <p>Мы не продаём персональные данные. Если у вас возникли вопросы об этой политике или вы хотите запросить доступ к информации либо её удаление в предусмотренных случаях, свяжитесь с EugeneR68 Software LLC через форму поддержки.</p>
+    <p><a class="app-link" href="feedback-form.html?lang=ru" data-i18n-lang-link="feedback-form.html">Связаться с поддержкой</a></p>
+  </div>
   </div>
 </section>
 
